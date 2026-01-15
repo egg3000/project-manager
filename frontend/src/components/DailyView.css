@@ -1,0 +1,185 @@
+.daily-view {
+  padding: 20px 0;
+}
+
+.daily-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.daily-header h1 {
+  margin: 0;
+  color: #2c3e50;
+}
+
+.ai-plan-section {
+  background: #e8f4f8;
+  border-left: 4px solid #007bff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 4px;
+}
+
+.ai-plan-section h2 {
+  margin-top: 0;
+  color: #007bff;
+}
+
+.daily-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 968px) {
+  .daily-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+.tasks-section,
+.logs-section {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.tasks-section h2,
+.logs-section h2 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.project-tasks-group {
+  margin-bottom: 25px;
+}
+
+.project-tasks-group h3 {
+  color: #34495e;
+  border-bottom: 2px solid #ecf0f1;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-item {
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border-left: 3px solid #007bff;
+}
+
+.task-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.task-title {
+  flex: 1;
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.task-due {
+  font-size: 12px;
+  color: #e74c3c;
+}
+
+.task-description {
+  font-size: 14px;
+  color: #666;
+  margin-top: 8px;
+}
+
+.logs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.logs-header h2 {
+  margin: 0;
+}
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.log-item {
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 4px;
+  border-left: 3px solid #28a745;
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 10px;
+}
+
+.log-project {
+  font-weight: 600;
+  color: #007bff;
+  flex: 1;
+}
+
+.log-time {
+  font-size: 12px;
+  color: #666;
+}
+
+.btn-edit-icon {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.btn-edit-icon:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.log-title {
+  margin: 8px 0;
+  color: #2c3e50;
+  font-size: 16px;
+}
+
+.log-content {
+  color: #444;
+  line-height: 1.6;
+}
+
+.empty-message {
+  color: #999;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+}
+
+.priority-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
